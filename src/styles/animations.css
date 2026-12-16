@@ -1,20 +1,51 @@
 @keyframes flameFlicker {
   0%,
   100% {
-    transform: scaleY(1) scaleX(1) rotate(-1deg);
+    transform: scaleY(1) scaleX(1) skewX(0deg) rotate(-1.5deg);
     opacity: 0.96;
   }
-  25% {
-    transform: scaleY(1.06) scaleX(0.95) rotate(1.5deg);
+  18% {
+    transform: scaleY(1.08) scaleX(0.94) skewX(2deg) rotate(2deg);
     opacity: 1;
   }
-  50% {
-    transform: scaleY(0.95) scaleX(1.03) rotate(-1.5deg);
-    opacity: 0.92;
+  37% {
+    transform: scaleY(0.93) scaleX(1.04) skewX(-2.5deg) rotate(-2.5deg);
+    opacity: 0.9;
   }
-  75% {
-    transform: scaleY(1.04) scaleX(0.97) rotate(1deg);
-    opacity: 0.98;
+  56% {
+    transform: scaleY(1.1) scaleX(0.92) skewX(1.5deg) rotate(1.8deg);
+    opacity: 1;
+  }
+  78% {
+    transform: scaleY(0.96) scaleX(1.02) skewX(-1.5deg) rotate(-1deg);
+    opacity: 0.94;
+  }
+}
+
+@keyframes flameCoreDance {
+  0%,
+  100% {
+    transform: scaleY(1) scaleX(1) translateY(0px) rotate(1deg);
+  }
+  30% {
+    transform: scaleY(1.09) scaleX(0.92) translateY(-1px) rotate(-2deg);
+  }
+  65% {
+    transform: scaleY(0.92) scaleX(1.05) translateY(0.5px) rotate(2.5deg);
+  }
+}
+
+@keyframes sparkRise {
+  0% {
+    transform: translateY(0px) translateX(0px) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-24px) translateX(3px) scale(0.2);
+    opacity: 0;
   }
 }
 
@@ -25,8 +56,8 @@
     transform: scale(1);
   }
   50% {
-    opacity: 0.92;
-    transform: scale(1.06);
+    opacity: 0.94;
+    transform: scale(1.07);
   }
 }
 
@@ -60,14 +91,63 @@
   }
 }
 
+@keyframes starTwinkle {
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes mirrorGlint {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(0.75) rotate(0deg);
+  }
+  45% {
+    opacity: 0.95;
+    transform: scale(1.15) rotate(12deg);
+  }
+  70% {
+    opacity: 0.35;
+    transform: scale(0.85) rotate(24deg);
+  }
+}
+
+@keyframes mirrorShineSweep {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
 .animate-flame {
-  animation: flameFlicker 2.4s ease-in-out infinite;
+  animation: flameFlicker 1.9s ease-in-out infinite;
   transform-origin: bottom center;
 }
 
-.animate-mini-flame {
-  animation: miniFlameFlicker 1.45s ease-in-out infinite;
-  transform-origin: 0px 0px;
+.animate-flame-core {
+  animation: flameCoreDance 1.35s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-spark {
+  animation: sparkRise 2.2s ease-out infinite;
 }
 
 .animate-diya-glow {
@@ -76,4 +156,25 @@
 
 .animate-subtle-float {
   animation: subtleFloat 4s ease-in-out infinite;
+}
+
+.animate-mini-flame {
+  animation: miniFlameFlicker 1.45s ease-in-out infinite;
+  transform-origin: 0px 0px;
+}
+
+.animate-star-twinkle {
+  animation: starTwinkle 3.8s ease-in-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.animate-mirror-glint {
+  animation: mirrorGlint 4.2s ease-in-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.animate-mirror-sweep {
+  animation: mirrorShineSweep 4.8s ease-in-out 0.3s 1 forwards;
 }

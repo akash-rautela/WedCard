@@ -47,7 +47,8 @@ export function OpeningScene({ isLit, onLight }) {
         <PalaceBackdrop isLit={isLit} />
         <LightBloom isLit={isLit} />
 
-        <div className="absolute inset-x-16 top-[36%] z-20 flex flex-col items-center justify-center">
+        {/* Central Arch Sanctuary: Delayed Couple Welcome centered vertically in the arch */}
+        <div className="absolute inset-x-10 top-[46%] z-20 flex -translate-y-1/2 flex-col items-center justify-center sm:inset-x-14">
           <OpeningWelcome isLit={isLit} opening={t.opening} couple={t.couple} />
         </div>
 
