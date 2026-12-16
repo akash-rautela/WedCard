@@ -18,12 +18,12 @@ export function InvitationCardSection() {
     >
       <ScrollReveal>
         {formalCard.ganeshaImage && (
-          <div className="mx-auto mb-10 flex max-w-[340px] flex-col items-center text-center">
+          <div className="mx-auto mb-10 flex max-w-[380px] flex-col items-center text-center">
             <div
-              className="relative h-44 w-44 sm:h-48 sm:w-48"
+              className="relative h-64 w-64 sm:h-72 sm:w-72"
               style={{
-                maskImage: 'radial-gradient(circle, black 62%, transparent 96%)',
-                WebkitMaskImage: 'radial-gradient(circle, black 62%, transparent 96%)',
+                maskImage: 'radial-gradient(circle, black 72%, transparent 99%)',
+                WebkitMaskImage: 'radial-gradient(circle, black 72%, transparent 99%)',
               }}
             >
               <img
