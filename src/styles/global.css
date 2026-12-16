@@ -7,6 +7,7 @@
     background-color: var(--color-bg-deep);
     color: var(--color-text-primary);
     font-family: var(--font-serif);
+    font-weight: 500;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -78,9 +79,9 @@ html[lang='hi'] .font-script {
 .text-gold-gradient {
   background: linear-gradient(
     180deg,
-    var(--color-gold-bright) 0%,
-    var(--color-gold) 55%,
-    var(--color-gold-muted) 100%
+    #faecc5 0%,
+    var(--color-gold-bright) 48%,
+    var(--color-gold) 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -90,7 +91,8 @@ html[lang='hi'] .font-script {
 .tracked-caps {
   font-family: var(--font-serif);
   font-size: var(--text-xs);
-  letter-spacing: 0.26em;
+  font-weight: 600;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--color-text-muted);
 }

@@ -23,7 +23,7 @@ export function OpeningWelcome({ isLit, opening, couple }) {
           delay: isLit ? baseDelay : 0,
           ease: [0.22, 1, 0.36, 1],
         }}
-        className="font-serif-editorial text-[0.95rem] tracking-[0.04em] text-[var(--color-text-primary)] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]"
+        className="font-serif-editorial text-base font-medium tracking-[0.04em] text-[var(--color-text-primary)] drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)] sm:text-[1.08rem]"
       >
         {opening.welcomeLead}
       </motion.p>

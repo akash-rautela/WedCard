@@ -24,13 +24,13 @@ export function CoupleNames({
       </h2>
 
       <div className="mt-2 space-y-0.5 text-center">
-        <p className="tracked-caps text-[0.6rem] tracking-[0.26em] text-[var(--color-text-muted)]">
+        <p className="tracked-caps text-[0.7rem] tracking-[0.24em] text-[var(--color-text-muted)]">
           {brideRelation}
         </p>
-        <p className="font-serif-editorial text-xs tracking-[0.14em] uppercase text-[var(--color-text-primary)] sm:text-[0.82rem]">
+        <p className="font-serif-editorial text-sm font-medium tracking-[0.12em] uppercase text-[var(--color-text-primary)] sm:text-[0.92rem]">
           {parentsBrideLineOne}
         </p>
-        <p className="font-serif-editorial text-xs tracking-[0.14em] uppercase text-[var(--color-text-primary)] sm:text-[0.82rem]">
+        <p className="font-serif-editorial text-sm font-medium tracking-[0.12em] uppercase text-[var(--color-text-primary)] sm:text-[0.92rem]">
           {parentsBrideLineTwo}
         </p>
       </div>
@@ -44,13 +44,13 @@ export function CoupleNames({
       </p>
 
       <div className="mt-2 space-y-0.5 text-center">
-        <p className="tracked-caps text-[0.6rem] tracking-[0.26em] text-[var(--color-text-muted)]">
+        <p className="tracked-caps text-[0.7rem] tracking-[0.24em] text-[var(--color-text-muted)]">
           {groomRelation}
         </p>
-        <p className="font-serif-editorial text-xs tracking-[0.14em] uppercase text-[var(--color-text-primary)] sm:text-[0.82rem]">
+        <p className="font-serif-editorial text-sm font-medium tracking-[0.12em] uppercase text-[var(--color-text-primary)] sm:text-[0.92rem]">
           {parentsGroomLineOne}
         </p>
-        <p className="font-serif-editorial text-xs tracking-[0.14em] uppercase text-[var(--color-text-primary)] sm:text-[0.82rem]">
+        <p className="font-serif-editorial text-sm font-medium tracking-[0.12em] uppercase text-[var(--color-text-primary)] sm:text-[0.92rem]">
           {parentsGroomLineTwo}
         </p>
       </div>

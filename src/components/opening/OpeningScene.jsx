@@ -30,7 +30,7 @@ export function OpeningScene({ isLit, onLight }) {
       id="opening"
       aria-labelledby="opening-title"
       onClick={!isLit ? onLight : undefined}
-      className={`relative flex min-h-dvh w-full items-center justify-center overflow-hidden bg-[#05060b] ${
+      className={`relative flex h-dvh min-h-[520px] w-full items-center justify-center overflow-hidden bg-[#05060b] ${
         !isLit ? 'cursor-pointer' : ''
       }`}
     >
@@ -43,7 +43,7 @@ export function OpeningScene({ isLit, onLight }) {
         }}
       />
 
-      <div className="relative h-dvh min-h-[640px] w-full max-w-[460px] overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.9)]">
+      <div className="relative h-full w-full overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.9)] sm:max-w-[480px]">
         <PalaceBackdrop isLit={isLit} />
         <LightBloom isLit={isLit} />
 

@@ -6,7 +6,7 @@ export function EventDescription({ text, align = 'left' }) {
 
   return (
     <p
-      className={`mt-1.5 max-w-[22ch] font-serif-editorial text-xs leading-relaxed text-[var(--color-text-muted)] sm:text-[0.82rem] ${
+      className={`mt-1.5 max-w-[24ch] font-serif-editorial text-sm font-medium leading-relaxed text-[var(--color-text-muted)] sm:text-[0.9rem] ${
         align === 'right' ? 'ml-auto text-right' : 'mr-auto text-left'
       }`}
     >

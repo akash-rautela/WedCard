@@ -70,7 +70,7 @@ export function EventMeta({ event, align = 'left' }) {
         </p>
       )}
 
-      <p className="mt-1.5 font-serif-editorial text-xs italic leading-snug text-[var(--color-text-primary)] sm:text-sm">
+      <p className="mt-1.5 font-serif-editorial text-sm font-medium italic leading-snug text-[var(--color-text-primary)] sm:text-base">
         {event.venue}
       </p>
 
@@ -80,7 +80,7 @@ export function EventMeta({ event, align = 'left' }) {
         type="button"
         onClick={() => downloadCalendarInvite(event)}
         aria-label={`${t.celebrations.addToCalendar}: ${event.title}`}
-        className="mt-2.5 cursor-pointer font-serif-editorial text-xs italic text-[var(--color-gold)] underline decoration-[var(--color-gold-border)] underline-offset-4 transition-colors hover:text-[var(--color-gold-bright)] sm:text-[0.82rem]"
+        className="mt-2.5 cursor-pointer font-serif-editorial text-sm font-medium italic text-[var(--color-gold-bright)] underline decoration-[var(--color-gold-border)] underline-offset-4 transition-colors hover:text-[var(--color-gold)]"
       >
         {t.celebrations.addToCalendar}
       </button>

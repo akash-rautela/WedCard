@@ -7,42 +7,42 @@
   --color-panel-overlay: rgba(11, 10, 15, 0.82);
 
   /* Antique & Champagne Gold Palette */
-  --color-gold: #d4af6a;
-  --color-gold-bright: #efd497;
-  --color-gold-muted: #9b7f4a;
-  --color-gold-subtle: rgba(212, 175, 106, 0.22);
-  --color-gold-border: rgba(212, 175, 106, 0.42);
-  --color-pearl: #e7dfd1;
+  --color-gold: #dfc07c;
+  --color-gold-bright: #f7dfa6;
+  --color-gold-muted: #b09158;
+  --color-gold-subtle: rgba(223, 192, 124, 0.25);
+  --color-gold-border: rgba(223, 192, 124, 0.48);
+  --color-pearl: #efe8db;
 
   /* Warm Diya Illumination */
   --color-warm-glow: #f59e3f;
   --color-warm-amber: #d97724;
   --color-flame-core: #fff6d6;
 
-  /* Text Hierarchy */
-  --color-text-primary: #f2ebe0;
-  --color-text-muted: #c8beaa;
-  --color-text-subtle: #8f8675;
+  /* Text Hierarchy (High-contrast editorial readability on mobile) */
+  --color-text-primary: #f7f1e6;
+  --color-text-muted: #ddd4c3;
+  --color-text-subtle: #b4a995;
 
   /* Event Time Accents (from reference timeline) */
-  --color-accent-mehendi: #8eb86f;
-  --color-accent-sangeet: #aa88d8;
-  --color-accent-wedding: #d86e5a;
+  --color-accent-mehendi: #9ac67a;
+  --color-accent-sangeet: #b999e6;
+  --color-accent-wedding: #e47c68;
 
   /* Typography */
   --font-script: 'Alex Brush', 'Brush Script MT', cursive;
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-devanagari: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
 
-  /* Type Scale (Mobile-first editorial) */
-  --text-xs: 0.72rem;
-  --text-sm: 0.875rem;
-  --text-base: 1.05rem;
-  --text-lg: 1.25rem;
-  --text-xl: 1.55rem;
-  --text-2xl: 2.15rem;
-  --text-3xl: 2.75rem;
-  --text-hero: clamp(2.6rem, 9vw, 3.6rem);
+  /* Type Scale (Mobile-first editorial, legible on small screens) */
+  --text-xs: 0.8rem;
+  --text-sm: 0.95rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.32rem;
+  --text-xl: 1.6rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 2.85rem;
+  --text-hero: clamp(2.85rem, 9.5vw, 3.75rem);
 
   /* Layout & Spacing */
   --max-width-mobile: 440px;
