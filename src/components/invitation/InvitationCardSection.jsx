@@ -5,7 +5,7 @@ import { InvitationArchCard } from './InvitationArchCard'
 
 /**
  * Section C — Formal Invitation Card
- * Opens with a revered Ganesh Vandana blessing medallion above the royal tome card.
+ * Opens with a full-page colorful Ganesh Vandana blessing illustration before the tome card.
  */
 export function InvitationCardSection() {
   const { t } = useLanguage()
@@ -15,32 +15,27 @@ export function InvitationCardSection() {
     <SectionContainer
       id="invitation-card"
       ariaLabelledBy="invitation-heading"
+      className="!pt-4 sm:!pt-6"
     >
       <ScrollReveal>
         {formalCard.ganeshaImage && (
-          <div className="mx-auto mb-10 flex max-w-[380px] flex-col items-center text-center">
-            <div
-              className="relative h-64 w-64 sm:h-72 sm:w-72"
-              style={{
-                maskImage: 'radial-gradient(circle, black 72%, transparent 99%)',
-                WebkitMaskImage: 'radial-gradient(circle, black 72%, transparent 99%)',
-              }}
-            >
+          <div className="mx-auto mb-10 flex w-full max-w-[440px] flex-col items-center text-center">
+            <div className="relative aspect-[3/4] w-full overflow-hidden rounded-sm border border-[var(--color-gold-border)] shadow-[var(--shadow-card)]">
               <img
                 src={formalCard.ganeshaImage}
-                alt="Lord Ganesha gold royal wedding blessing emblem"
+                alt="Colorful royal Lord Ganesha wedding blessing artwork"
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-contain"
+                className="h-full w-full object-cover object-center"
               />
             </div>
-            <p className="font-devanagari mt-2 text-sm tracking-wide text-[var(--color-gold-bright)]">
+            <p className="font-devanagari mt-4 text-base font-medium tracking-wide text-[var(--color-gold-bright)] sm:text-lg">
               {t.formalCard.invocation}
             </p>
-            <p className="mt-1 font-serif-editorial text-sm italic text-[var(--color-text-muted)]">
+            <p className="mt-1 font-serif-editorial text-base italic text-[var(--color-text-muted)]">
               {t.formalCard.ganeshaBlessing}
             </p>
-            <OrnamentDivider size="sm" className="mt-3 mb-0" />
+            <OrnamentDivider size="sm" className="mt-4 mb-0" />
           </div>
         )}
 

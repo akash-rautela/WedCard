@@ -14,7 +14,11 @@ export function DateRevealSection() {
   const { t } = useLanguage()
 
   return (
-    <SectionContainer id="date-reveal" ariaLabelledBy="date-heading">
+    <SectionContainer
+      id="date-reveal"
+      ariaLabelledBy="date-heading"
+      className="!pb-4 sm:!pb-6"
+    >
       <ScrollReveal>
         <SectionHeading id="date-heading" title={t.dateReveal.heading} />
         <OrnamentDivider />
