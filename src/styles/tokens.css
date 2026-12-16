@@ -1,0 +1,71 @@
+:root {
+  /* Core Surfaces (Rich midnight obsidian-charcoal matching Sheesh Mahal benchmark) */
+  --color-bg-deep: #0b0a0f;
+  --color-bg-midnight: #121017;
+  --color-panel: #14121a;
+  --color-panel-elevated: #1c1924;
+  --color-panel-overlay: rgba(11, 10, 15, 0.82);
+
+  /* Antique & Champagne Gold Palette */
+  --color-gold: #d4af6a;
+  --color-gold-bright: #efd497;
+  --color-gold-muted: #9b7f4a;
+  --color-gold-subtle: rgba(212, 175, 106, 0.22);
+  --color-gold-border: rgba(212, 175, 106, 0.42);
+  --color-pearl: #e7dfd1;
+
+  /* Warm Diya Illumination */
+  --color-warm-glow: #f59e3f;
+  --color-warm-amber: #d97724;
+  --color-flame-core: #fff6d6;
+
+  /* Text Hierarchy */
+  --color-text-primary: #f2ebe0;
+  --color-text-muted: #c8beaa;
+  --color-text-subtle: #8f8675;
+
+  /* Event Time Accents (from reference timeline) */
+  --color-accent-mehendi: #8eb86f;
+  --color-accent-sangeet: #aa88d8;
+  --color-accent-wedding: #d86e5a;
+
+  /* Typography */
+  --font-script: 'Alex Brush', 'Brush Script MT', cursive;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-devanagari: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+
+  /* Type Scale (Mobile-first editorial) */
+  --text-xs: 0.72rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.05rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.55rem;
+  --text-2xl: 2.15rem;
+  --text-3xl: 2.75rem;
+  --text-hero: clamp(2.6rem, 9vw, 3.6rem);
+
+  /* Layout & Spacing */
+  --max-width-mobile: 440px;
+  --max-width-content: 520px;
+  --section-py: clamp(3.5rem, 8vw, 5.5rem);
+  --section-px: 1.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.875rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  /* Borders, Radii & Shadows */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-arch-top: 9999px;
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.65);
+  --shadow-gold-glow: 0 0 28px rgba(212, 175, 106, 0.16);
+  --shadow-diya-bloom: 0 0 90px 28px rgba(245, 158, 63, 0.35);
+
+  /* Motion */
+  --duration-fast: 240ms;
+  --duration-normal: 550ms;
+  --duration-slow: 1100ms;
+  --ease-royal: cubic-bezier(0.22, 1, 0.36, 1);
+}

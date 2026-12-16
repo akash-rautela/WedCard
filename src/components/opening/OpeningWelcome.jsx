@@ -1,0 +1,75 @@
+import { motion, useReducedMotion } from 'framer-motion'
+import { OrnamentDivider } from '../common'
+
+/**
+ * Delayed ceremonial welcome text revealed inside the dark Sheesh Mahal arch
+ * after the diya illuminates the doorway.
+ */
+export function OpeningWelcome({ isLit, opening, couple }) {
+  const prefersReduced = useReducedMotion()
+
+  const baseDelay = prefersReduced ? 0.05 : 0.55
+
+  return (
+    <div
+      className="relative z-20 flex flex-col items-center px-4 text-center"
+      aria-live="polite"
+    >
+      <motion.p
+        initial={false}
+        animate={isLit ? { opacity: 1, y: 0 } : { opacity: 0, y: 10 }}
+        transition={{
+          duration: prefersReduced ? 0.15 : 0.7,
+          delay: isLit ? baseDelay : 0,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className="font-serif-editorial text-[0.95rem] tracking-[0.04em] text-[var(--color-text-primary)] drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)]"
+      >
+        {opening.welcomeLead}
+      </motion.p>
+
+      <motion.h1
+        id="opening-title"
+        initial={false}
+        animate={isLit ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 }}
+        transition={{
+          duration: prefersReduced ? 0.15 : 0.85,
+          delay: isLit ? baseDelay + 0.18 : 0,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className="font-script mt-2 flex flex-col items-center text-[var(--text-hero)] leading-[1.06] text-gold-gradient drop-shadow-[0_4px_14px_rgba(0,0,0,0.95)]"
+      >
+        <span>{couple.partnerOne}</span>
+        <span className="my-0.5 text-[1.65rem] leading-none text-[var(--color-gold)]">
+          {couple.connectorAnd || '&'}
+        </span>
+        <span>{couple.partnerTwo}</span>
+      </motion.h1>
+
+      <motion.div
+        initial={false}
+        animate={isLit ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.92 }}
+        transition={{
+          duration: prefersReduced ? 0.15 : 0.7,
+          delay: isLit ? baseDelay + 0.36 : 0,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+      >
+        <OrnamentDivider size="sm" className="my-3" />
+      </motion.div>
+
+      <motion.p
+        initial={false}
+        animate={isLit ? { opacity: 1, y: 0 } : { opacity: 0, y: 8 }}
+        transition={{
+          duration: prefersReduced ? 0.15 : 0.65,
+          delay: isLit ? baseDelay + 0.5 : 0,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className="tracked-caps text-[0.76rem] tracking-[0.34em] text-[var(--color-text-primary)]"
+      >
+        {couple.city}
+      </motion.p>
+    </div>
+  )
+}

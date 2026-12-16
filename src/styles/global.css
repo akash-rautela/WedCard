@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./animations.css";
+
+@layer base {
+  html {
+    background-color: var(--color-bg-deep);
+    color: var(--color-text-primary);
+    font-family: var(--font-serif);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #101016;
+    /* Mottled dark charcoal-indigo stone/velvet texture + stardust matching reference */
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.78' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.085 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3Ccircle cx='28' cy='42' r='0.9' fill='%23ffffff' fill-opacity='0.28'/%3E%3Ccircle cx='96' cy='19' r='0.7' fill='%23d4af6a' fill-opacity='0.34'/%3E%3Ccircle cx='164' cy='76' r='1.1' fill='%23ffffff' fill-opacity='0.24'/%3E%3Ccircle cx='54' cy='128' r='0.8' fill='%23ffffff' fill-opacity='0.22'/%3E%3Ccircle cx='192' cy='158' r='0.9' fill='%23d4af6a' fill-opacity='0.3'/%3E%3Ccircle cx='118' cy='186' r='1.0' fill='%23ffffff' fill-opacity='0.26'/%3E%3Ccircle cx='18' cy='196' r='0.7' fill='%23ffffff' fill-opacity='0.2'/%3E%3Ccircle cx='144' cy='134' r='0.6' fill='%23d4af6a' fill-opacity='0.26'/%3E%3C/svg%3E"),
+      radial-gradient(ellipse at 50% 0%, rgba(36, 36, 52, 0.28) 0%, transparent 65%);
+    background-repeat: repeat, no-repeat;
+    background-size: 220px 220px, 100% 100%;
+    color: var(--color-text-primary);
+    overflow-x: hidden;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  button,
+  a,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-bright);
+    outline-offset: 3px;
+  }
+}
+
+/* Shared editorial typography utilities */
+.font-script {
+  font-family: var(--font-script);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+html[lang='hi'] .font-script {
+  font-family: var(--font-devanagari);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-devanagari {
+  font-family: var(--font-devanagari);
+}
+
+.text-gold {
+  color: var(--color-gold);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(
+    180deg,
+    var(--color-gold-bright) 0%,
+    var(--color-gold) 55%,
+    var(--color-gold-muted) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tracked-caps {
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

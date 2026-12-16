@@ -1,0 +1,429 @@
+WEDDING INVITATION WEBSITE MASTER BLUEPRINT + GITHUB COPILOT BUILD
+INSTRUCTIONS Version 1.0
+
+PURPOSE Build a new, mobile-first React website that recreates the
+supplied wedding invitation reference video as closely as practical. The
+reference is a dark, royal Sheesh Mahal-inspired invitation with an
+interactive diya opening, scratch-to-reveal date, formal invitation
+card, story/gallery, alternating event timeline, countdown, venue/travel
+details, dress code, family section, music player and RSVP.
+
+IMPORTANT EXPECTATION This document is a detailed specification, not
+executable code. Pasting it into VS Code by itself will not create the
+website. Use it as project instructions for GitHub Copilot Chat/Agent.
+Ask Copilot to implement one phase/component at a time, inspect the
+existing files before editing, and run the project after each phase.
+
+A perfect pixel-identical copy cannot be guaranteed from a screen
+recording alone. Match the visible layout, palette, typography,
+proportions, content order and interaction behavior closely. Exact
+fonts, images, textures, copy and hidden states must be
+supplied/confirmed. Use original or licensed assets; do not copy
+proprietary source code or protected assets from the reference website.
+
+============================================================ 1.
+REFERENCE VISUAL DIRECTION — DO NOT REDESIGN
+============================================================
+
+The reference look must remain the design benchmark: - Deep midnight
+navy / almost-black textured background. - Antique/champagne gold
+typography, borders, ornaments and dividers. - Warm amber/orange light
+around the diya. - Traditional Indian palace / Sheesh Mahal / carved
+arch visual language. - Elegant script for couple names and selected
+headings. - Readable serif typography for body text. - Centred,
+editorial composition with generous vertical spacing. - Ornate
+arch-shaped frames for photos and invitation panels. - Subtle glow, soft
+shadows and restrained motion. - Long, single-page, vertically
+scrollable mobile invitation. - Avoid generic SaaS cards, bright
+gradients, modern dashboard styling or unrelated redesigns.
+
+Create design tokens before building: - Background, panel, gold, muted
+gold, warm glow, body text and muted text colors. - Font families and
+type scale. - Content max-width and spacing scale. - Border, radius,
+shadow and glow presets. - Animation durations and easing. - Shared
+texture, arch frame and ornament assets.
+
+Use CSS variables in src/styles/tokens.css. Keep all sections visually
+consistent.
+
+============================================================ 2. COMPLETE
+PAGE ORDER AND COMPONENT TREE
+============================================================
+
+App └── InvitationPage ├── OpeningScene │ ├── PalaceBackdrop │ ├── Diya
+│ ├── FlameAnimation │ ├── LightBloom │ ├── OpeningPrompt │ └──
+OpeningWelcome ├── DateRevealSection │ ├── SectionHeading │ ├──
+OrnamentDivider │ ├── ScratchDateCard │ └── ScratchTile (Day / Month /
+Year) ├── InvitationCardSection │ ├── InvitationArchCard │ ├── Monogram
+│ ├── InvitationCopy │ ├── CoupleNames │ └── FamilyNames ├──
+OurStorySection │ ├── StoryMilestone │ ├── CouplePhotoGallery │ └──
+ArchPhotoFrame ├── CelebrationTimeline │ ├── TimelineTrack │ ├──
+TimelineEvent │ ├── TimelineEventImage │ └── EventMeta ├──
+CountdownVenueSection │ ├── WeddingCountdown │ ├── VenueDetails │ └──
+VenueHeroImage ├── GettingThereSection │ ├── MapPreview │ ├──
+GoogleMapsButton │ ├── TravelDirections │ └── AccommodationInfo ├──
+DressCodeSection │ ├── DressCodeHeroImage │ ├── DressCodeEvent │ └──
+ColorSwatches ├── OurFamiliesSection │ ├── FamilyIntroduction │ └──
+FamilyPortraitCard ├── MusicPlayer │ ├── TrackArtwork │ ├──
+PlaybackControls │ └── ExternalMusicLink ├── RSVPSection │ ├── RSVPForm
+│ ├── GuestNameInput │ ├── EventAttendanceRow │ ├── GuestCountControl │
+└── WhatsAppSubmitButton └── Footer
+
+Keep each major section in its own component file. Shared design
+primitives should be reusable, not copied into every section.
+
+============================================================ 3.
+COMPONENT-BY-COMPONENT SPECIFICATION
+============================================================
+
+A. OPENING SCENE — PALACE + DIYA Reference behavior: - Full-screen
+ornate palace / Sheesh Mahal doorway. - Initial state is dark, cool and
+atmospheric. - Diya is placed near the bottom centre on a ledge. - A
+short instruction such as “Tap to light the lamp” is visible. - On tap,
+the diya flame appears; warm golden light blooms outward and illuminates
+the palace. - Welcome/couple text appears inside the arch after the
+lighting transition. - Flame continues a subtle natural flicker.
+
+Components: - PalaceBackdrop: layered background artwork/texture. -
+Diya: lamp base and flame layers. - FlameAnimation: gentle flicker, not
+a static emoji. - LightBloom: radial warm glow expanding from lamp. -
+OpeningPrompt: disappears after activation. - OpeningWelcome: delayed
+text reveal.
+
+Implementation: - React state for unlit/lit state. - CSS keyframes
+and/or Framer Motion for flame, bloom and text. - Use layered
+gradients/transparent overlays for light. - Prevent repeated taps from
+restarting the sequence. - Provide a clear way to continue/scroll. -
+Optimize for mid-range Android devices.
+
+Acceptance checks: [ ] First load is unlit. [ ] Tap lights diya. [ ]
+Warm illumination spreads from diya. [ ] Welcome text reveals at the
+right moment. [ ] Flame keeps flickering subtly. [ ] No jank or
+horizontal overflow on mobile.
+
+B. DATE REVEAL — SCRATCH CARD Reference behavior: - Section heading “The
+Date” with ornament divider. - Instruction asks visitor to
+scratch/reveal. - Three separate square tiles show Day, Month and Year
+after scratching. - Reference visible date example: 14 / February /
+2027. Replace with client-confirmed date. - Scratch should work with
+finger and mouse.
+
+Components: - ScratchDateCard. - ScratchTile (one for day, one for
+month, one for year). - ScratchInstruction.
+
+Implementation: - HTML Canvas or a well-maintained scratch-card
+library. - Keep revealed date as normal DOM text below the scratch
+surface for accessibility. - Set a sensible reveal threshold. - Support
+touch and mouse. - Add accessible “Reveal date” button as alternative. -
+Decide whether each tile scratches independently or one shared surface;
+match reference after checking recording.
+
+Acceptance: [ ] All three date values are correct. [ ] Scratch works on
+Android touch and desktop mouse. [ ] The cover erases smoothly. [ ] Text
+remains accessible. [ ] Date is still available if canvas fails.
+
+C. FORMAL INVITATION CARD Reference behavior: - Tall ornate arch-shaped
+card. - Small monogram/crest near top. - Formal invitation wording. -
+Couple names in elegant gold script. - Parents/family names and wedding
+details in smaller type. - Centred, ceremonial hierarchy.
+
+Components: - InvitationArchCard, Monogram, InvitationCopy, CoupleNames,
+FamilyNames. - Keep text as HTML, not baked into an image. - Handle long
+names without clipping. - Use client-approved copy only.
+
+Acceptance: [ ] Arch frame matches reference style. [ ] Names and
+wording are editable. [ ] Text scales on small screens. [ ] No text is
+clipped.
+
+D. OUR STORY + PHOTO GALLERY Reference behavior: - “Our Story” heading
+and ornament divider. - Short story paragraphs/milestones. - “Us, so
+far” / couple photo area using ornate arch-shaped frames. - Photo
+gallery may support swipe/navigation.
+
+Components: - OurStorySection. - StoryMilestone. - CouplePhotoGallery. -
+ArchPhotoFrame. - GalleryNavigation if needed.
+
+Implementation: - Gentle scroll reveal. - Client photos with correct
+crop/focal point. - Mobile swipe if gallery is horizontally navigable. -
+Add alt text.
+
+Acceptance: [ ] Story content follows supplied order. [ ] Photos use
+arch-shaped frames. [ ] Swipe/navigation works if included. [ ] No image
+stretching.
+
+E. CELEBRATION TIMELINE Reference behavior: - “The Celebrations”
+heading. - A vertical centre line with markers. - Event blocks alternate
+left and right around the line. - Each event has an ornate/arch-shaped
+image, event name, date, time and short description. - Visible reference
+examples include Mehendi, Sangeet and Wedding; client schedule is
+authoritative.
+
+Components: - CelebrationTimeline. - TimelineTrack. - TimelineEvent. -
+TimelineEventImage. - EventMeta. - EventDescription.
+
+Implementation: - Store events in data/events.js, not duplicated in
+JSX. - Animate markers/line and event content on scroll. - Preserve
+chronological order. - On narrow phones keep alternating rhythm where
+readable; do not replace with generic dashboard cards.
+
+Acceptance: [ ] Correct event order. [ ] Left/right alternating layout
+resembles reference. [ ] Images use arch treatment. [ ]
+Date/time/description are data-driven. [ ] Mobile text is readable.
+
+F. COUNTDOWN + VENUE Reference behavior: - “The celebration begins”
+style heading. - Countdown units: days, hours, minutes, seconds. - Venue
+name, address and large venue photograph.
+
+Components: - WeddingCountdown. - VenueDetails. - VenueHeroImage.
+
+Implementation: - Native JavaScript date/time logic. - Use explicit
+wedding timezone in config. - Update once per second. - Handle event
+already passed. - Do not assume visitor’s local timezone equals wedding
+timezone.
+
+Acceptance: [ ] Countdown matches configured event date/time. [ ]
+Timezone is correct. [ ] Post-event state is handled. [ ] Venue image is
+optimized and correctly cropped.
+
+G. GETTING THERE + WHERE TO STAY Reference behavior: - Map/location
+preview and prominent Google Maps action. - “Getting there” travel
+guidance. - “Where to stay” accommodation details.
+
+Components: - MapPreview. - GoogleMapsButton. - TravelDirections. -
+AccommodationInfo.
+
+Implementation: - Use client-supplied exact Google Maps/place URL. - If
+map embed is blocked, show address and open-map link. - Only include
+verified travel/hotel information.
+
+Acceptance: [ ] Maps button opens correct venue. [ ] Address is visible
+as text. [ ] Travel/accommodation copy is confirmed.
+
+H. DRESS CODE Reference behavior: - Dress code heading and short
+intro. - Group outfit inspiration image. - Event-wise attire
+instructions and colour swatches.
+
+Components: - DressCodeSection. - DressCodeHeroImage. -
+DressCodeEvent. - ColorSwatches.
+
+Acceptance: [ ] One entry per relevant event. [ ] Swatches have text
+colour names too. [ ] Images are client-provided or licensed.
+
+I. OUR FAMILIES Reference behavior: - “Our Families” heading and
+introductory family text/names. - Couple/family portrait in a decorative
+frame. - Short caption/closing acknowledgement.
+
+Components: - OurFamiliesSection. - FamilyIntroduction. - FamilyNames. -
+FamilyPortraitCard.
+
+Acceptance: [ ] Correct names and relationships. [ ] Portrait frame
+follows the reference visual language. [ ] No invented family details.
+
+J. MUSIC PLAYER Reference behavior: - Compact music card with
+artwork/photo. - Track title/artist. - Previous/play/next style controls
+if tracks are provided. - External “Play on Spotify” style link.
+
+Components: - MusicPlayer. - TrackArtwork. - PlaybackControls. -
+ExternalMusicLink.
+
+Implementation: - HTMLAudioElement for approved audio. - Do not autoplay
+before user interaction. - Show play/pause state and handle errors. -
+External Spotify link opens Spotify; do not imply website can control
+Spotify playback.
+
+Acceptance: [ ] Play/pause works. [ ] Audio starts only after user
+action. [ ] External link is correct. [ ] Controls have accessible
+labels.
+
+K. RSVP Reference behavior: - “Will you join us?” heading and supporting
+copy. - Name field. - Event attendance rows with minus/plus guest-count
+controls. - “Send on WhatsApp” action. - Closing family message and
+couple monogram/names.
+
+Components: - RSVPSection. - RSVPForm. - GuestNameInput. -
+EventAttendanceRow. - GuestCountControl. - WhatsAppSubmitButton. -
+ClosingMessage. - FooterMonogram.
+
+Implementation: - Validate name and attendance. - Guest count minimum 0
+and maximum configurable. - Compose a readable WhatsApp message from
+form values. - Open WhatsApp using client-approved phone number. - Do
+not claim responses are saved to a database unless a backend is actually
+implemented.
+
+Acceptance: [ ] Name validation works. [ ] Guest counts cannot go below
+zero. [ ] WhatsApp message contains correct selections. [ ] Correct
+client WhatsApp number is used. [ ] Closing section matches theme.
+
+============================================================ 4.
+RECOMMENDED TECH STACK
+============================================================
+
+-   React + Vite: app foundation.
+-   JavaScript initially (TypeScript optional if comfortable).
+-   Tailwind CSS + custom CSS: responsive layout and exact visual
+    styling.
+-   Framer Motion: reveal, transition, timeline and opening animations.
+-   HTML Canvas: scratch-card interaction.
+-   Lucide React: functional icons only.
+-   Native JavaScript Date: countdown.
+-   HTMLAudioElement: audio player.
+-   Google Maps URL or approved embed: map/navigation.
+-   WhatsApp click-to-chat URL: RSVP handoff.
+-   WebP/AVIF images: optimized photography.
+
+Keep dependencies lean. Do not install a library for every small
+animation.
+
+============================================================ 5.
+SUGGESTED PROJECT FOLDER STRUCTURE
+============================================================
+
+src/ app/ App.jsx InvitationPage.jsx components/ common/
+SectionHeading.jsx OrnamentDivider.jsx ArchFrame.jsx GoldButton.jsx
+ScrollReveal.jsx SectionContainer.jsx Monogram.jsx opening/
+OpeningScene.jsx PalaceBackdrop.jsx Diya.jsx FlameAnimation.jsx
+LightBloom.jsx date/ DateRevealSection.jsx ScratchDateCard.jsx
+ScratchTile.jsx invitation/ InvitationCardSection.jsx story/
+OurStorySection.jsx StoryMilestone.jsx CouplePhotoGallery.jsx
+celebrations/ CelebrationTimeline.jsx TimelineEvent.jsx venue/
+CountdownVenueSection.jsx WeddingCountdown.jsx GettingThereSection.jsx
+MapPreview.jsx dress-code/ DressCodeSection.jsx DressCodeEvent.jsx
+families/ OurFamiliesSection.jsx music/ MusicPlayer.jsx rsvp/
+RSVPSection.jsx RSVPForm.jsx EventAttendanceRow.jsx data/ invitation.js
+events.js story.js dressCode.js assets/ images/ textures/ ornaments/
+fonts/ audio/ styles/ tokens.css global.css animations.css main.jsx
+
+============================================================ 6. GLOBAL
+QUALITY REQUIREMENTS
+============================================================
+
+-   Mobile-first; test widths 360px, 390px, 430px, then tablet/desktop.
+-   No horizontal overflow.
+-   Smooth vertical scrolling and touch interactions.
+-   Respect prefers-reduced-motion.
+-   Accessible buttons, labels, focus states and image alt text.
+-   Maintain readable contrast over textures/photos.
+-   No autoplay audio before user gesture.
+-   Optimize image sizes and lazy-load below-the-fold images.
+-   Test on a real Android phone, not only desktop preview.
+-   Use CSS variables and reusable components.
+-   Keep all client-specific content in data/config files.
+-   Do not invent names, dates, times, venue, family relations or
+    contact details.
+
+============================================================ 7. CLIENT
+CONTENT / ASSETS CHECKLIST
+============================================================
+
+Obtain before final polishing: [ ] Couple names and exact spelling. [ ]
+Parent/family names and approved relationships. [ ] Invitation wording.
+[ ] Wedding date, event dates and exact times. [ ] Wedding timezone. [ ]
+Event list and descriptions. [ ] Story text and milestones. [ ]
+Couple/family/event photographs. [ ] Venue name, full address and Google
+Maps URL. [ ] Getting-there and accommodation details. [ ] Dress-code
+copy, colour palette and outfit images. [ ] Approved music/audio file
+and external music link. [ ] RSVP WhatsApp number. [ ] Guest count
+limits and attendance options. [ ] Approved fonts, texture and
+decorative assets. [ ] Hosting/domain requirements.
+
+============================================================ 8. BUILD
+PLAN — FOLLOW THIS ORDER
+============================================================
+
+PHASE 1 — PROJECT FOUNDATION [ ] Create React + Vite project. [ ]
+Install Tailwind CSS and Framer Motion. [ ] Create folder structure. [ ]
+Add global CSS tokens and fonts. [ ] Build shared SectionHeading,
+OrnamentDivider, ArchFrame and SectionContainer. [ ] Create a temporary
+full-page skeleton in the correct section order.
+
+PHASE 2 — OPENING EXPERIENCE [ ] Build PalaceBackdrop. [ ] Build Diya
+and FlameAnimation. [ ] Build LightBloom. [ ] Implement tap-to-light
+sequence. [ ] Add OpeningWelcome reveal. [ ] Test on Android.
+
+PHASE 3 — INVITATION CONTENT [ ] Build scratch date tiles. [ ] Build
+formal invitation arch card. [ ] Build Our Story. [ ] Build arch photo
+gallery. [ ] Compare each section with the reference.
+
+PHASE 4 — EVENTS + VENUE [ ] Build alternating celebration timeline. [ ]
+Build countdown. [ ] Build venue section. [ ] Build map and travel
+information. [ ] Test dates, timezone and links.
+
+PHASE 5 — REMAINING SECTIONS [ ] Build dress code. [ ] Build families
+section. [ ] Build music player. [ ] Build RSVP form and WhatsApp
+message. [ ] Build closing section/footer.
+
+PHASE 6 — VISUAL MATCH + QA [ ] Compare each section with reference
+screenshots/video frames. [ ] Tune typography, spacing, colours, image
+crop and arch proportions. [ ] Tune animation duration/easing. [ ] Test
+all touch, click, scroll and form interactions. [ ] Test mobile, tablet
+and desktop. [ ] Test reduced motion and keyboard navigation. [ ] Check
+performance and console errors. [ ] Verify every client detail. [ ]
+Confirm no section is missing.
+
+============================================================ 9. GITHUB
+COPILOT WORKFLOW — IMPORTANT
+============================================================
+
+Do not paste this entire document and ask Copilot to generate the whole
+website in one shot. That usually causes inconsistent styling, missing
+sections and hard-to-debug code.
+
+Recommended workflow: 1. Create the React + Vite project in VS Code. 2.
+Open GitHub Copilot Chat/Agent. 3. Add this document to the project root
+as: WEDDING_WEBSITE_BLUEPRINT.txt 4. If available, also add reference
+screenshots/video keyframes to a reference/ folder. 5. Ask Copilot to
+read the blueprint first and summarize the planned structure. Do not let
+it code yet. 6. Ask it to implement Phase 1 only. 7. Run the website and
+inspect it. 8. Ask it to implement one component/phase at a time. 9.
+After each component, compare it with the reference and fix differences
+before proceeding. 10. Keep Git commits/checkpoints after each working
+phase so changes can be rolled back.
+
+FIRST PROMPT FOR GITHUB COPILOT:
+
+“Read WEDDING_WEBSITE_BLUEPRINT.txt completely. This file is the source
+of truth for the website. Do not redesign the visual direction or omit
+any listed section. The target is a close recreation of the supplied
+Sheesh Mahal wedding invitation reference: dark navy textured
+background, antique gold typography and ornaments, palace arches, warm
+diya lighting, scratch-to-reveal date, alternating timeline and all
+listed sections.
+
+Before writing code: 1. Inspect the current project files and
+package.json. 2. Summarize the required page sections and component
+architecture. 3. Identify missing assets/content that must remain
+placeholders. 4. Propose the implementation order. 5. Do not generate
+the whole website yet. Wait for my approval before starting Phase 1.
+
+When coding later, implement only the phase/component I request. Reuse
+shared components and design tokens. Do not change completed components
+unless necessary. Do not invent client details. After each phase, tell
+me which checklist items are complete, which remain, which files
+changed, and how to test the result.”
+
+PROMPT TEMPLATE FOR EACH NEXT COMPONENT:
+
+“Using WEDDING_WEBSITE_BLUEPRINT.txt as the source of truth, implement
+only [COMPONENT/PHASE NAME]. Match the reference visual language and
+behavior. Inspect existing code before editing. Reuse current
+tokens/components. Do not redesign or modify unrelated completed
+sections. Make it responsive and accessible. After coding, list files
+changed, behavior implemented, checklist items completed, and manual
+tests I should perform.”
+
+============================================================ 10.
+DEFINITION OF DONE
+============================================================
+
+The website is not complete merely because it renders. It is complete
+only when: [ ] Every listed section exists in the correct order. [ ]
+Each interaction works. [ ] The visual language closely matches the
+reference. [ ] Mobile layout and scrolling work smoothly. [ ] Names,
+dates, times, venue and links are client-approved. [ ] Images/audio are
+approved and optimized. [ ] No console errors or broken assets remain. [
+] All checklist items have been tested.
+
+FINAL RULE: Treat the supplied reference video as the design benchmark.
+Do not replace its visual identity with a generic wedding template.
+Build cleanly, modularly and phase-by-phase, and verify each section
+before moving on.

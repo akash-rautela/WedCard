@@ -1,0 +1,572 @@
+{
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\.oxlintrc.json": {
+    "mtime": 1797406268.096854,
+    "seen": 1797407063.464728,
+    "ast_hash": "5e6e3cea3e89137071c142dd7835b0ef",
+    "semantic_hash": "5e6e3cea3e89137071c142dd7835b0ef"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\package.json": {
+    "mtime": 1797406500.3277037,
+    "seen": 1797407063.464728,
+    "ast_hash": "71fee9ac3a013fba3915918ed4d15caf",
+    "semantic_hash": "71fee9ac3a013fba3915918ed4d15caf"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\app\\App.jsx": {
+    "mtime": 1797406404.8498874,
+    "seen": 1797407063.464728,
+    "ast_hash": "a68bf93fba06f618dcafc3e09e58bcd5",
+    "semantic_hash": "a68bf93fba06f618dcafc3e09e58bcd5"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\app\\InvitationPage.jsx": {
+    "mtime": 1797408469.7549298,
+    "seen": 1797408821.1355453,
+    "ast_hash": "f6b8319e7f62f49b4e3bca7d82ac865b",
+    "semantic_hash": "f6b8319e7f62f49b4e3bca7d82ac865b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\ArchFrame.jsx": {
+    "mtime": 1797406371.5202825,
+    "seen": 1797407063.464728,
+    "ast_hash": "4e3eda8cf431d1e073114b921bcd265e",
+    "semantic_hash": "4e3eda8cf431d1e073114b921bcd265e"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\GoldButton.jsx": {
+    "mtime": 1797406371.5291848,
+    "seen": 1797407063.464728,
+    "ast_hash": "d47b94b8f72be790710713a47e21d7e5",
+    "semantic_hash": "d47b94b8f72be790710713a47e21d7e5"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\Monogram.jsx": {
+    "mtime": 1797406371.5511644,
+    "seen": 1797407063.464728,
+    "ast_hash": "05ee790d672765f060ab2560007c6e7f",
+    "semantic_hash": "05ee790d672765f060ab2560007c6e7f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\OrnamentDivider.jsx": {
+    "mtime": 1797406371.5070586,
+    "seen": 1797407063.464728,
+    "ast_hash": "c030b709c12674dc35507bcea2a063e7",
+    "semantic_hash": "c030b709c12674dc35507bcea2a063e7"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\ScrollReveal.jsx": {
+    "mtime": 1797406371.542943,
+    "seen": 1797407063.464728,
+    "ast_hash": "f45d5f97db352dc6627ba1065ffca00c",
+    "semantic_hash": "f45d5f97db352dc6627ba1065ffca00c"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\SectionContainer.jsx": {
+    "mtime": 1797406385.909819,
+    "seen": 1797407063.464728,
+    "ast_hash": "61d2fe11ad1f6a8f3b147c8894c7d504",
+    "semantic_hash": "61d2fe11ad1f6a8f3b147c8894c7d504"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\SectionHeading.jsx": {
+    "mtime": 1797406371.4984143,
+    "seen": 1797407063.464728,
+    "ast_hash": "159aa4b45172a6e13e044c06b8e0785f",
+    "semantic_hash": "159aa4b45172a6e13e044c06b8e0785f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\common\\index.js": {
+    "mtime": 1797406404.873235,
+    "seen": 1797407063.464728,
+    "ast_hash": "30a0b87ffc1100bcd1241740a56ccddd",
+    "semantic_hash": "30a0b87ffc1100bcd1241740a56ccddd"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\data\\dressCode.js": {
+    "mtime": 1797406385.9447696,
+    "seen": 1797407063.464728,
+    "ast_hash": "8aab39daa16888cafcf00f824211a451",
+    "semantic_hash": "8aab39daa16888cafcf00f824211a451"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\data\\events.js": {
+    "mtime": 1797406385.9275672,
+    "seen": 1797407063.464728,
+    "ast_hash": "5339b69cff441f16dfa4ed6c8d52f4d8",
+    "semantic_hash": "5339b69cff441f16dfa4ed6c8d52f4d8"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\data\\invitation.js": {
+    "mtime": 1797406385.9202685,
+    "seen": 1797407063.464728,
+    "ast_hash": "ca0d7feab549cb902c326c4abae5ea23",
+    "semantic_hash": "ca0d7feab549cb902c326c4abae5ea23"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\data\\story.js": {
+    "mtime": 1797406385.936894,
+    "seen": 1797407063.464728,
+    "ast_hash": "9b76c5f235dc1c33ceacd7d1ce336cdc",
+    "semantic_hash": "9b76c5f235dc1c33ceacd7d1ce336cdc"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\main.jsx": {
+    "mtime": 1797406404.8633716,
+    "seen": 1797407063.464728,
+    "ast_hash": "1d9572b9da4bddb18643a3f937eddbfa",
+    "semantic_hash": "1d9572b9da4bddb18643a3f937eddbfa"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\styles\\animations.css": {
+    "mtime": 1797407718.4702077,
+    "seen": 1797408821.1355453,
+    "ast_hash": "157bb191cf69c5ac9eb7e479be540827",
+    "semantic_hash": "157bb191cf69c5ac9eb7e479be540827"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\styles\\global.css": {
+    "mtime": 1797406349.637893,
+    "seen": 1797407063.464728,
+    "ast_hash": "ba9c071a4e1bc44849ef87c3f3b72871",
+    "semantic_hash": "ba9c071a4e1bc44849ef87c3f3b72871"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\styles\\tokens.css": {
+    "mtime": 1797406349.6246488,
+    "seen": 1797407063.464728,
+    "ast_hash": "da9ed5a3035e2938a4989bd00684f2ad",
+    "semantic_hash": "da9ed5a3035e2938a4989bd00684f2ad"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\vite.config.js": {
+    "mtime": 1797406349.6094246,
+    "seen": 1797407063.464728,
+    "ast_hash": "844f5af05f82be907aaa0ee656d7ae33",
+    "semantic_hash": "844f5af05f82be907aaa0ee656d7ae33"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\README.md": {
+    "mtime": 1797406268.1803923,
+    "seen": 1797407063.464728,
+    "ast_hash": "75eb386f17caf77fd6fe3ce1d90968ee",
+    "semantic_hash": "75eb386f17caf77fd6fe3ce1d90968ee"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\WEDDING_WEBSITE_BLUEPRINT.txt": {
+    "mtime": 1797405576.9664524,
+    "seen": 1797407063.464728,
+    "ast_hash": "7f2aabb7bcce99d761644458a044c89e",
+    "semantic_hash": "7f2aabb7bcce99d761644458a044c89e"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\index.html": {
+    "mtime": 1797406349.6162722,
+    "seen": 1797407063.464728,
+    "ast_hash": "6dbd202c8ffb858056fe44065dfe38d5",
+    "semantic_hash": "6dbd202c8ffb858056fe44065dfe38d5"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\public\\favicon.svg": {
+    "mtime": 1797406268.2917826,
+    "seen": 1797407063.464728,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": "7e840862161341271697daa99a40d76b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\public\\icons.svg": {
+    "mtime": 1797406268.319632,
+    "seen": 1797407063.464728,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": "3b4fcfcf393eca4d264dca4a4663bc37"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\reference\\ref-01-opening.jpg": {
+    "mtime": 1797406151.1937764,
+    "seen": 1797407063.464728,
+    "ast_hash": "c47b295c13dec90781901e3b7ece421c",
+    "semantic_hash": "c47b295c13dec90781901e3b7ece421c"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\reference\\ref-02-celebrations.jpg": {
+    "mtime": 1797406151.1954901,
+    "seen": 1797407063.464728,
+    "ast_hash": "9041d01a1422c56ccef11cf5bc32e315",
+    "semantic_hash": "9041d01a1422c56ccef11cf5bc32e315"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\reference\\ref-03-travel-dresscode.jpg": {
+    "mtime": 1797406151.197714,
+    "seen": 1797407063.464728,
+    "ast_hash": "234655ede88856d473f052fda0303ef6",
+    "semantic_hash": "234655ede88856d473f052fda0303ef6"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\CelebrationTimeline.jsx": {
+    "mtime": 1797408185.592415,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ce0e397b683825cf510bab068bed4a81",
+    "semantic_hash": "ce0e397b683825cf510bab068bed4a81"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\EventDescription.jsx": {
+    "mtime": 1797408185.199173,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d2f777171ccdfde39b9b4a7185244276",
+    "semantic_hash": "d2f777171ccdfde39b9b4a7185244276"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\EventMeta.jsx": {
+    "mtime": 1797408185.2828748,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ad1b45b9d5cc72b7cd599df9d0d8d2a4",
+    "semantic_hash": "ad1b45b9d5cc72b7cd599df9d0d8d2a4"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\TimelineEvent.jsx": {
+    "mtime": 1797408185.4005504,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d2d0dc5125299788a4fa15dc86368367",
+    "semantic_hash": "d2d0dc5125299788a4fa15dc86368367"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\TimelineEventImage.jsx": {
+    "mtime": 1797408185.1210797,
+    "seen": 1797408821.1355453,
+    "ast_hash": "18c6d31c892710bf1f4afdee5de9a1ed",
+    "semantic_hash": "18c6d31c892710bf1f4afdee5de9a1ed"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\TimelineTrack.jsx": {
+    "mtime": 1797408185.5031414,
+    "seen": 1797408821.1355453,
+    "ast_hash": "8cff4fdb52eb9a61239858f80b38492f",
+    "semantic_hash": "8cff4fdb52eb9a61239858f80b38492f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\celebrations\\index.js": {
+    "mtime": 1797408185.6927483,
+    "seen": 1797408821.1355453,
+    "ast_hash": "6fb5f67aca3a479083dfa581ad4c1810",
+    "semantic_hash": "6fb5f67aca3a479083dfa581ad4c1810"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\date\\DateRevealSection.jsx": {
+    "mtime": 1797407868.5275571,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ff26e48efaa0142f8d9edd25ab947dfc",
+    "semantic_hash": "ff26e48efaa0142f8d9edd25ab947dfc"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\date\\ScratchDateCard.jsx": {
+    "mtime": 1797407868.404735,
+    "seen": 1797408821.1355453,
+    "ast_hash": "2e88e58e5ece68c92b7bcd46d4cd5a4f",
+    "semantic_hash": "2e88e58e5ece68c92b7bcd46d4cd5a4f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\date\\ScratchInstruction.jsx": {
+    "mtime": 1797407868.226791,
+    "seen": 1797408821.1355453,
+    "ast_hash": "3ed91aa6d15650ffa7e586853784394a",
+    "semantic_hash": "3ed91aa6d15650ffa7e586853784394a"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\date\\ScratchTile.jsx": {
+    "mtime": 1797407962.036237,
+    "seen": 1797408821.1355453,
+    "ast_hash": "44e76ec2b3ce314a5bca98e4239f109a",
+    "semantic_hash": "44e76ec2b3ce314a5bca98e4239f109a"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\date\\index.js": {
+    "mtime": 1797407868.610989,
+    "seen": 1797408821.1355453,
+    "ast_hash": "2558430926cd5699f2a8490fdc72a2b0",
+    "semantic_hash": "2558430926cd5699f2a8490fdc72a2b0"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\dress-code\\ColorSwatches.jsx": {
+    "mtime": 1797408413.1592288,
+    "seen": 1797408821.1355453,
+    "ast_hash": "f7d2a85cd4118df30956a949bf4916d5",
+    "semantic_hash": "f7d2a85cd4118df30956a949bf4916d5"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\dress-code\\DressCodeEvent.jsx": {
+    "mtime": 1797408413.2675807,
+    "seen": 1797408821.1355453,
+    "ast_hash": "22dcc82d61a587f7e3d12ceaf6c444fa",
+    "semantic_hash": "22dcc82d61a587f7e3d12ceaf6c444fa"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\dress-code\\DressCodeHeroImage.jsx": {
+    "mtime": 1797408625.150033,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ecf06dbc2003a8637731832f23469136",
+    "semantic_hash": "ecf06dbc2003a8637731832f23469136"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\dress-code\\DressCodeSection.jsx": {
+    "mtime": 1797408413.365751,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d7834faeb9fba867579d92afda4afa3b",
+    "semantic_hash": "d7834faeb9fba867579d92afda4afa3b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\dress-code\\index.js": {
+    "mtime": 1797408413.4861805,
+    "seen": 1797408821.1355453,
+    "ast_hash": "987782844fa3b1da6f9af9770abb199d",
+    "semantic_hash": "987782844fa3b1da6f9af9770abb199d"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\families\\FamilyIntroduction.jsx": {
+    "mtime": 1797408413.5688202,
+    "seen": 1797408821.1355453,
+    "ast_hash": "0bc699497743168a5b30546ea16955e8",
+    "semantic_hash": "0bc699497743168a5b30546ea16955e8"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\families\\FamilyPortraitCard.jsx": {
+    "mtime": 1797408413.6737466,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ab3bd107610bcdf824095ada33c3a18e",
+    "semantic_hash": "ab3bd107610bcdf824095ada33c3a18e"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\families\\OurFamiliesSection.jsx": {
+    "mtime": 1797408413.774484,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ce72d4d3adb53d0f603545f510d01673",
+    "semantic_hash": "ce72d4d3adb53d0f603545f510d01673"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\families\\index.js": {
+    "mtime": 1797408413.9058645,
+    "seen": 1797408821.1355453,
+    "ast_hash": "0053fbc7f27addf786dafc7553fcefe0",
+    "semantic_hash": "0053fbc7f27addf786dafc7553fcefe0"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\CoupleNames.jsx": {
+    "mtime": 1797407883.3288815,
+    "seen": 1797408821.1355453,
+    "ast_hash": "60e2970fbccd063beab08f7d038e5f65",
+    "semantic_hash": "60e2970fbccd063beab08f7d038e5f65"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\FamilyNames.jsx": {
+    "mtime": 1797407883.4026942,
+    "seen": 1797408821.1355453,
+    "ast_hash": "b0c560f58c1331db677ec8ae0f277395",
+    "semantic_hash": "b0c560f58c1331db677ec8ae0f277395"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\InvitationArchCard.jsx": {
+    "mtime": 1797407883.558639,
+    "seen": 1797408821.1355453,
+    "ast_hash": "8327db8889c94e17a809f552596d614f",
+    "semantic_hash": "8327db8889c94e17a809f552596d614f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\InvitationCardSection.jsx": {
+    "mtime": 1797407883.641659,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d8bb665fd5ee18dd4e962b4aadc8cc88",
+    "semantic_hash": "d8bb665fd5ee18dd4e962b4aadc8cc88"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\InvitationCopy.jsx": {
+    "mtime": 1797407883.473266,
+    "seen": 1797408821.1355453,
+    "ast_hash": "a1187b8ac350010952523f6bef6b7e7d",
+    "semantic_hash": "a1187b8ac350010952523f6bef6b7e7d"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\invitation\\index.js": {
+    "mtime": 1797407883.715839,
+    "seen": 1797408821.1355453,
+    "ast_hash": "e71ba630d3a7af05b2d5f074619268a3",
+    "semantic_hash": "e71ba630d3a7af05b2d5f074619268a3"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\music\\ExternalMusicLink.jsx": {
+    "mtime": 1797408432.761075,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d2e8d455a0f8c89efc13ec48b215f6bb",
+    "semantic_hash": "d2e8d455a0f8c89efc13ec48b215f6bb"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\music\\MusicPlayer.jsx": {
+    "mtime": 1797408432.8616993,
+    "seen": 1797408821.1355453,
+    "ast_hash": "ccf548052c008086330f0aa29ef9fc55",
+    "semantic_hash": "ccf548052c008086330f0aa29ef9fc55"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\music\\PlaybackControls.jsx": {
+    "mtime": 1797408432.648175,
+    "seen": 1797408821.1355453,
+    "ast_hash": "44d44ea3654b739bc1df96c954dbae55",
+    "semantic_hash": "44d44ea3654b739bc1df96c954dbae55"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\music\\TrackArtwork.jsx": {
+    "mtime": 1797408432.5552838,
+    "seen": 1797408821.1355453,
+    "ast_hash": "b2c1f27e9ccd7d1d30235b66a1cf0112",
+    "semantic_hash": "b2c1f27e9ccd7d1d30235b66a1cf0112"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\music\\index.js": {
+    "mtime": 1797408432.9533417,
+    "seen": 1797408821.1355453,
+    "ast_hash": "cae5b9805a276a3aab3276cd39cbc390",
+    "semantic_hash": "cae5b9805a276a3aab3276cd39cbc390"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\Diya.jsx": {
+    "mtime": 1797407718.6114707,
+    "seen": 1797408821.1355453,
+    "ast_hash": "563014181bf54e3e9b02cd1cd438a226",
+    "semantic_hash": "563014181bf54e3e9b02cd1cd438a226"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\FlameAnimation.jsx": {
+    "mtime": 1797407718.5368009,
+    "seen": 1797408821.1355453,
+    "ast_hash": "febeb74489f37476d04c94e9130130aa",
+    "semantic_hash": "febeb74489f37476d04c94e9130130aa"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\LightBloom.jsx": {
+    "mtime": 1797407718.685861,
+    "seen": 1797408821.1355453,
+    "ast_hash": "f26af35eba424b98f8168983e343dc7f",
+    "semantic_hash": "f26af35eba424b98f8168983e343dc7f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\OpeningPrompt.jsx": {
+    "mtime": 1797407166.0421326,
+    "seen": 1797408821.1355453,
+    "ast_hash": "7699867ac486a23a360aa8fc535b52ec",
+    "semantic_hash": "7699867ac486a23a360aa8fc535b52ec"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\OpeningScene.jsx": {
+    "mtime": 1797407187.519183,
+    "seen": 1797408821.1355453,
+    "ast_hash": "9c3f9f55d8e1874f176b2c88975df9dd",
+    "semantic_hash": "9c3f9f55d8e1874f176b2c88975df9dd"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\OpeningWelcome.jsx": {
+    "mtime": 1797407166.0944977,
+    "seen": 1797408821.1355453,
+    "ast_hash": "063eb499e68bb9408c538cc440b74a9b",
+    "semantic_hash": "063eb499e68bb9408c538cc440b74a9b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\PalaceBackdrop.jsx": {
+    "mtime": 1797407848.339681,
+    "seen": 1797408821.1355453,
+    "ast_hash": "8174706921794fe23de2f66096f290a7",
+    "semantic_hash": "8174706921794fe23de2f66096f290a7"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\opening\\index.js": {
+    "mtime": 1797407188.164832,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d30bb568447eeda25542d968b1b8c7e6",
+    "semantic_hash": "d30bb568447eeda25542d968b1b8c7e6"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\ClosingMessage.jsx": {
+    "mtime": 1797408455.3463144,
+    "seen": 1797408821.1355453,
+    "ast_hash": "664fea61fd4389ffe1d91470d27c59b1",
+    "semantic_hash": "664fea61fd4389ffe1d91470d27c59b1"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\EventAttendanceRow.jsx": {
+    "mtime": 1797408454.8922498,
+    "seen": 1797408821.1355453,
+    "ast_hash": "fbb446653e06904455f5c5d7752fc988",
+    "semantic_hash": "fbb446653e06904455f5c5d7752fc988"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\Footer.jsx": {
+    "mtime": 1797408455.538269,
+    "seen": 1797408821.1355453,
+    "ast_hash": "952f13f2bc4f401a500dcd6d86538c62",
+    "semantic_hash": "952f13f2bc4f401a500dcd6d86538c62"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\FooterMonogram.jsx": {
+    "mtime": 1797408455.4311318,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d61909f89877f35f8b1d69424b5d4ca8",
+    "semantic_hash": "d61909f89877f35f8b1d69424b5d4ca8"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\GuestCountControl.jsx": {
+    "mtime": 1797408454.7721345,
+    "seen": 1797408821.1355453,
+    "ast_hash": "76602e10e00c4fecf5bd01a509719327",
+    "semantic_hash": "76602e10e00c4fecf5bd01a509719327"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\GuestNameInput.jsx": {
+    "mtime": 1797408454.6474082,
+    "seen": 1797408821.1355453,
+    "ast_hash": "e8f9b01ddd5922afd8ca629ca2acbd4d",
+    "semantic_hash": "e8f9b01ddd5922afd8ca629ca2acbd4d"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\RSVPForm.jsx": {
+    "mtime": 1797408455.1047325,
+    "seen": 1797408821.1355453,
+    "ast_hash": "4cb2bc33fcc9b733ed3d5ce85b60ce2b",
+    "semantic_hash": "4cb2bc33fcc9b733ed3d5ce85b60ce2b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\RSVPSection.jsx": {
+    "mtime": 1797408455.2228458,
+    "seen": 1797408821.1355453,
+    "ast_hash": "b2ab1c2375eaee5892f45eb4556a934e",
+    "semantic_hash": "b2ab1c2375eaee5892f45eb4556a934e"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\WhatsAppSubmitButton.jsx": {
+    "mtime": 1797408454.983513,
+    "seen": 1797408821.1355453,
+    "ast_hash": "95042516b46928cb9615c03428e2fa1a",
+    "semantic_hash": "95042516b46928cb9615c03428e2fa1a"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\rsvp\\index.js": {
+    "mtime": 1797408455.6299946,
+    "seen": 1797408821.1355453,
+    "ast_hash": "8bcfaac1c2393abfd1596a8042f49b5d",
+    "semantic_hash": "8bcfaac1c2393abfd1596a8042f49b5d"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\ArchPhotoFrame.jsx": {
+    "mtime": 1797407899.53696,
+    "seen": 1797408821.1355453,
+    "ast_hash": "5ef53cde85206b21100fbc4de6b61dc4",
+    "semantic_hash": "5ef53cde85206b21100fbc4de6b61dc4"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\CouplePhotoGallery.jsx": {
+    "mtime": 1797407899.6988125,
+    "seen": 1797408821.1355453,
+    "ast_hash": "2130cfaf0f9a8aa437fc38e48f9dbed8",
+    "semantic_hash": "2130cfaf0f9a8aa437fc38e48f9dbed8"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\GalleryNavigation.jsx": {
+    "mtime": 1797407899.6009374,
+    "seen": 1797408821.1355453,
+    "ast_hash": "903b0abfb6b3749f5909a14177fbd674",
+    "semantic_hash": "903b0abfb6b3749f5909a14177fbd674"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\OurStorySection.jsx": {
+    "mtime": 1797407899.772487,
+    "seen": 1797408821.1355453,
+    "ast_hash": "8adb9dc7a2983d08accf14b039352a72",
+    "semantic_hash": "8adb9dc7a2983d08accf14b039352a72"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\StoryMilestone.jsx": {
+    "mtime": 1797407899.4557774,
+    "seen": 1797408821.1355453,
+    "ast_hash": "0509d336c572613e4240c06e7dad0fb6",
+    "semantic_hash": "0509d336c572613e4240c06e7dad0fb6"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\story\\index.js": {
+    "mtime": 1797407899.84086,
+    "seen": 1797408821.1355453,
+    "ast_hash": "19fcb1d8f79ee6f41364df97835947d7",
+    "semantic_hash": "19fcb1d8f79ee6f41364df97835947d7"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\AccommodationInfo.jsx": {
+    "mtime": 1797408223.151489,
+    "seen": 1797408821.1355453,
+    "ast_hash": "eae4dca60bd01203a904db3130f4fda9",
+    "semantic_hash": "eae4dca60bd01203a904db3130f4fda9"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\CountdownVenueSection.jsx": {
+    "mtime": 1797408203.5103238,
+    "seen": 1797408821.1355453,
+    "ast_hash": "604dc6423a4696dc874dce9c26d8664c",
+    "semantic_hash": "604dc6423a4696dc874dce9c26d8664c"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\GettingThereSection.jsx": {
+    "mtime": 1797408223.2355442,
+    "seen": 1797408821.1355453,
+    "ast_hash": "20638e8c4d32f0cb89e0d8227e60a76f",
+    "semantic_hash": "20638e8c4d32f0cb89e0d8227e60a76f"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\GoogleMapsButton.jsx": {
+    "mtime": 1797408222.9655006,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d9a6a8af685f8f105396795537d2efb2",
+    "semantic_hash": "d9a6a8af685f8f105396795537d2efb2"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\MapPreview.jsx": {
+    "mtime": 1797408222.8553545,
+    "seen": 1797408821.1355453,
+    "ast_hash": "bdd7a980276fe847cadd47d5c2ab5915",
+    "semantic_hash": "bdd7a980276fe847cadd47d5c2ab5915"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\TravelDirections.jsx": {
+    "mtime": 1797408223.0714111,
+    "seen": 1797408821.1355453,
+    "ast_hash": "3f3987f8fac73c553d4db621ca76c3e6",
+    "semantic_hash": "3f3987f8fac73c553d4db621ca76c3e6"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\VenueDetails.jsx": {
+    "mtime": 1797408203.4203238,
+    "seen": 1797408821.1355453,
+    "ast_hash": "48d6c3509e3e925a04aed664122ebf8b",
+    "semantic_hash": "48d6c3509e3e925a04aed664122ebf8b"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\VenueHeroImage.jsx": {
+    "mtime": 1797408203.336084,
+    "seen": 1797408821.1355453,
+    "ast_hash": "438edc9497e6aa939fca2ca9fc978d3c",
+    "semantic_hash": "438edc9497e6aa939fca2ca9fc978d3c"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\WeddingCountdown.jsx": {
+    "mtime": 1797408203.234286,
+    "seen": 1797408821.1355453,
+    "ast_hash": "b6cc2ffc5ed35448732a601545b01ac5",
+    "semantic_hash": "b6cc2ffc5ed35448732a601545b01ac5"
+  },
+  "C:\\Users\\VICTUS\\OneDrive\\Desktop\\wedCard\\src\\components\\venue\\index.js": {
+    "mtime": 1797408223.3304737,
+    "seen": 1797408821.1355453,
+    "ast_hash": "d254eae731119b188f7e09fb93552002",
+    "semantic_hash": "d254eae731119b188f7e09fb93552002"
+  }
+}

@@ -1,0 +1,79 @@
+@keyframes flameFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) scaleX(1) rotate(-1deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: scaleY(1.06) scaleX(0.95) rotate(1.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scaleY(0.95) scaleX(1.03) rotate(-1.5deg);
+    opacity: 0.92;
+  }
+  75% {
+    transform: scaleY(1.04) scaleX(0.97) rotate(1deg);
+    opacity: 0.98;
+  }
+}
+
+@keyframes diyaGlowPulse {
+  0%,
+  100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.92;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes subtleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes miniFlameFlicker {
+  0%,
+  100% {
+    transform: scaleY(0.95) scaleX(1) rotate(-4deg);
+    opacity: 0.92;
+  }
+  25% {
+    transform: scaleY(1.28) scaleX(0.88) rotate(5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: scaleY(0.82) scaleX(1.12) rotate(-6deg);
+    opacity: 0.84;
+  }
+  75% {
+    transform: scaleY(1.18) scaleX(0.94) rotate(4deg);
+    opacity: 0.98;
+  }
+}
+
+.animate-flame {
+  animation: flameFlicker 2.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-mini-flame {
+  animation: miniFlameFlicker 1.45s ease-in-out infinite;
+  transform-origin: 0px 0px;
+}
+
+.animate-diya-glow {
+  animation: diyaGlowPulse 3.6s ease-in-out infinite;
+}
+
+.animate-subtle-float {
+  animation: subtleFloat 4s ease-in-out infinite;
+}
