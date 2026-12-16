@@ -18,7 +18,7 @@ export function CoupleNames({
     <div className="mt-4 flex w-full flex-col items-center text-center">
       <h2
         id={headingId}
-        className="font-script max-w-full break-words text-[clamp(2.5rem,9vw,3.1rem)] leading-[1.12] text-gold-gradient"
+        className="font-script max-w-full break-words text-[clamp(2.05rem,7.2vw,2.5rem)] leading-[1.12] text-gold-gradient"
       >
         {partnerOneFull}
       </h2>
@@ -39,7 +39,7 @@ export function CoupleNames({
         {connectorWord}
       </p>
 
-      <p className="font-script max-w-full break-words text-[clamp(2.5rem,9vw,3.1rem)] leading-[1.12] text-gold-gradient">
+      <p className="font-script max-w-full break-words text-[clamp(2.05rem,7.2vw,2.5rem)] leading-[1.12] text-gold-gradient">
         {partnerTwoFull}
       </p>
 
